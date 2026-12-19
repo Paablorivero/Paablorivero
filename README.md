@@ -40,7 +40,7 @@ Sigo aprendiendo dia a dia y me esfuerzo en aprender siempre algo nuevo.
 
 ### 🚀 ¿En qué estoy trabajando ahora?
 
-- 🎓 Cursando el grado superior de **Desarrollo de Aplicaciones Web (DAW)**.
+- 🎓 Realizando unas practicas en la consultora **AXPE**.
 - 💻 Creacion de proyectos personales para aprender nuevas tecnologias.
 - 🌱 Profundizando en la creación de interfaces de usuario y mejorando mis habilidades en diseño web.
 
